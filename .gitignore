@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.env
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+checkpoints/
+*.crc
+_SUCCESS
+
+# Airflow
+airflow/logs/
+airflow/airflow.db
+airflow/airflow.cfg
+airflow/*.pid
+
+# Data / local lake (keep sample/)
+data/raw/
+data/bronze/
+data/silver/
+data/gold/
+data/tmp/
+!data/sample/
+!data/schemas/
+
+# Docker / local volumes
+.docker-volumes/
+minio-data/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
+
+# GCP credentials
+**/credentials*.json
+**/service-account*.json
+.gcloud/
+
+# Terraform
+infra/gcp/**/.terraform/
+infra/gcp/**/*.tfstate*
+infra/gcp/**/tfplan

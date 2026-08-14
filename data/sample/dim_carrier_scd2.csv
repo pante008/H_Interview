@@ -1,0 +1,9 @@
+carrier_code,carrier_name,alliance,valid_from,valid_to,is_current
+AA,American Airlines,oneworld,2015-01-01,9999-12-31,1
+DL,Delta Air Lines,SkyTeam,2015-01-01,9999-12-31,1
+UA,United Airlines,Star Alliance,2015-01-01,9999-12-31,1
+WN,Southwest Airlines,,2015-01-01,9999-12-31,1
+B6,JetBlue Airways,,2015-01-01,9999-12-31,1
+AS,Alaska Airlines,,2018-01-01,2020-12-31,0
+AS,Alaska Airlines,oneworld,2021-01-01,9999-12-31,1
+NK,Spirit Airlines,,2015-01-01,9999-12-31,1

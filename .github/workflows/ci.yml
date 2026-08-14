@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install deps
+        run: |
+          pip install -r requirements.txt
+      - name: Generate sample + reference data
+        run: |
+          python scripts/generate_sample_bts.py
+          python scripts/generate_reference_data.py
+      - name: Unit tests
+        env:
+          PYTHONPATH: src
+          PYSPARK_PYTHON: python
+          STORAGE_BACKEND: local
+          LOCAL_DATA_ROOT: ${{ github.workspace }}/data
+          POSTGRES_HOST: localhost
+        run: pytest -q

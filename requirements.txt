@@ -1,0 +1,10 @@
+pyspark==3.5.1
+confluent-kafka==2.5.3
+pandas==2.2.2
+boto3==1.35.29
+psycopg2-binary==2.9.9
+python-dotenv==1.0.1
+pytest==8.3.3
+requests==2.32.3
+streamlit==1.38.0
+sqlalchemy==2.0.35

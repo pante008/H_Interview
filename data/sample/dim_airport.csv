@@ -1,0 +1,13 @@
+airport_iata,airport_name,city,state,latitude,longitude,timezone
+ATL,Hartsfield-Jackson Atlanta International,Atlanta,GA,33.6407,-84.4277,America/New_York
+ORD,Chicago O'Hare International,Chicago,IL,41.9742,-87.9073,America/Chicago
+DFW,Dallas/Fort Worth International,Dallas,TX,32.8998,-97.0403,America/Chicago
+DEN,Denver International,Denver,CO,39.8561,-104.6737,America/Denver
+LAX,Los Angeles International,Los Angeles,CA,33.9416,-118.4085,America/Los_Angeles
+JFK,John F Kennedy International,New York,NY,40.6413,-73.7781,America/New_York
+SFO,San Francisco International,San Francisco,CA,37.6213,-122.379,America/Los_Angeles
+SEA,Seattle-Tacoma International,Seattle,WA,47.4502,-122.3088,America/Los_Angeles
+LAS,Harry Reid International,Las Vegas,NV,36.084,-115.1537,America/Los_Angeles
+MIA,Miami International,Miami,FL,25.7959,-80.287,America/New_York
+BOS,Boston Logan International,Boston,MA,42.3656,-71.0096,America/New_York
+PHX,Phoenix Sky Harbor International,Phoenix,AZ,33.4373,-112.0078,America/Phoenix
